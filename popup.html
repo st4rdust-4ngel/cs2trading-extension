@@ -170,6 +170,40 @@
       opacity: 0.5;
       text-align: center;
     }
+    
+    .settings-section {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .settings-label {
+      font-size: 11px;
+      opacity: 0.6;
+      margin-bottom: 4px;
+      display: block;
+    }
+    
+    .settings-input {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.2);
+      color: white;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    
+    .settings-input:focus {
+      outline: none;
+      border-color: #00d4ff;
+    }
+    
+    .btn-small {
+      padding: 6px 12px;
+      font-size: 12px;
+    }
   </style>
 </head>
 <body>
@@ -193,7 +227,14 @@
   </div>
   
   <div class="footer">
-    Trade Verifier Extension v1.0.0
+    <div class="settings-section">
+      <label class="settings-label">API URL (for local testing)</label>
+      <input type="text" id="apiUrl" class="settings-input" placeholder="https://dislounge.com/api">
+      <button id="saveApiUrl" class="btn btn-primary btn-small">Save API URL</button>
+    </div>
+    <div style="margin-top: 12px;">
+      Trade Verifier Extension v1.0.0
+    </div>
   </div>
   
   <script src="popup.js"></script>
